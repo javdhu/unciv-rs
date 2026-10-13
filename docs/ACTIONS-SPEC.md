@@ -1,6 +1,6 @@
 # Actions spec (M6)
 
-Status: A1-A6 decided on 2026-10-13; M6a built (How M6a is built, at the end), M6b not started.
+Status: A1-A6 decided on 2026-10-13; M6a built and approved (How M6a is built, at the end); M6b being built. It was also decided that civ-sim's `attacked` event carries the defender's owner, so the log stops reading the engine's sentence.
 
 | | Choice | Pick |
 |---|---|---|
